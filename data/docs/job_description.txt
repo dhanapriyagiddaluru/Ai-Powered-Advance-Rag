@@ -1,0 +1,13 @@
+﻿Job Title: Java Developer
+
+We are looking for a fresher Java Developer with knowledge of Core Java, OOPs, Spring Boot, REST API, MySQL, HTML, CSS, JavaScript, and basic problem-solving skills.
+
+Responsibilities:
+- Develop backend APIs using Java and Spring Boot.
+- Work with MySQL database.
+- Test APIs using Postman.
+- Understand user requirements and build application features.
+- Write clean and maintainable code.
+
+Required Skills:
+Java, Spring Boot, REST API, MySQL, OOPs, HTML, CSS, JavaScript, GitHub, Postman.

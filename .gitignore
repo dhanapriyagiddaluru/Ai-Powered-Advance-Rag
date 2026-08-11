@@ -1,0 +1,9 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+storage/
+qdrant_data/
+ragdb.sqlite
+data/docs/*.pdf
